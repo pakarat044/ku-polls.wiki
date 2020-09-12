@@ -1,3 +1,4 @@
+## requirement
 1. user can create the poll.
 2. user can set the published date and the poll must open at that time.
 3. the poll can show the total voted.
