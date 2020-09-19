@@ -1,5 +1,5 @@
 ## Goal
-a poll website that visitors can choose the question and vote the answer then the website can collect all of the data that visitors voted
+a poll website that visitors can choose the question and vote the answer then the website can collect all of the data that visitors voted.
 
 ## Features
 1. show all of the polls.
@@ -11,8 +11,8 @@ a poll website that visitors can choose the question and vote the answer then th
 
 ## Acceptance Criteria
 1. website can run.
-2. visitors can choose the question and vote the answer then the website can collect all of the data that visitors voted
-3. website passes all the unit test
+2. visitors can choose the question and vote the answer then the website can collect all of the data that visitors voted.
+3. website passes all the unit tests.
 
 ## Retrospective
 learned about the basics of Django, Python, CSS, HTML for creating polls Website.
