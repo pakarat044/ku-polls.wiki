@@ -11,6 +11,6 @@ SurveyMonkey has limits on free forms, including the number of survey items and 
 ## Page
 * [[vision statement]]
 * [[requirement]]
-* [[iteration 1 Plan]]
-* [[iteration 2 Plan]]
-* [[iteration 3 Plan]]
+* [[iteration 1 Plan]] and [Task Board](https://github.com/pakarat044/ku-polls/projects/1)
+* [[iteration 2 Plan]] and [Task Board](https://github.com/pakarat044/ku-polls/projects/3)
+* [[iteration 3 Plan]] and [Task Board](https://github.com/pakarat044/ku-polls/projects/2)
